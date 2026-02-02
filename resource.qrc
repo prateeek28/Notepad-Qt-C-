@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/rec">
+        <file>img/Copyfile.png</file>
+        <file>img/Cutfileimg.png</file>
+        <file>img/Exitfile.png</file>
+        <file>img/Open-File-PNG-Pic.png</file>
+        <file>img/Pasteimg.png</file>
+        <file>img/redoimg.png</file>
+        <file>img/Saveasimg.png</file>
+        <file>img/saveimg.png</file>
+        <file>img/undofile.png</file>
+        <file>img/Newfile.png</file>
+        <file>img/About.jpg</file>
+        <file>img/SAVEAS.png</file>
+    </qresource>
+</RCC>
